@@ -1,0 +1,80 @@
+body {
+    font-family: Georgia, serif;
+    background-color: #fff0f5;
+    color: #a45f7e;
+    text-align: center;
+    margin: 0;
+    padding: 1em;
+}
+
+h1 {
+    color: #c4779b;
+    font-size: 4rem;
+}
+
+p {
+    color: #b985a0;
+    font-size: 2rem;
+}
+
+.mixer{
+    background-color: white;
+    border: 1px solid #f0cddd;
+    border-radius: 15px;
+    padding: 1rem;
+    width: 25rem;
+    margin: 15px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.mixer h2{
+    color: #c4779b;
+    font-size: 1.5em;
+}
+
+button{
+    font-family: Georgia, serif;
+    border: none;
+    border-radius: 1.5em;
+    padding: 0.5em 1em;
+    margin: 0.1em;
+    cursor: pointer;
+    color: #80546b;
+    font-size: 0.8em;
+}
+
+.playButton{
+    background-color: #d7eadb;;
+}
+
+.pauseButton {
+    background-color: #f9e3bd;
+}
+
+.volumeUpButton,
+.volumeDownButton{
+    background-color: #e8ddf5;
+
+}
+
+.allSoundMixer {
+    background-color: #f8dce9;
+    border-radius: 15px;
+    padding: 1em;
+    margin: 1em;
+}
+
+#playAll{
+    background-color: #4f7a5c;
+    color: #ffe6f3;
+}
+   
+#muteAll{
+    background-color: #a45f7e;
+    color: #ffe6f3;
+}
+
+button:hover{
+    opacity: 0.8;
+}
